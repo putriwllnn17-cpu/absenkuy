@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment & Neon secrets
+.env
+.env.local
+.env.*.local
+.neon
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+
+# Local databases & uploads
+*.db
+*.sqlite
+*.sqlite3
+public/uploads/
+backend/uploads/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
