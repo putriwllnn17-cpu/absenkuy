@@ -41,7 +41,7 @@ async function runInit() {
       address TEXT NOT NULL,
       start_date DATE NOT NULL,
       end_date DATE NOT NULL,
-      photo_url VARCHAR(255),
+      photo_url TEXT,
       created_at TIMESTAMP NOT NULL DEFAULT NOW(),
       updated_at TIMESTAMP NOT NULL DEFAULT NOW()
     );
@@ -65,7 +65,7 @@ async function runInit() {
       leave_type VARCHAR(20) NOT NULL,
       leave_date DATE NOT NULL,
       reason TEXT NOT NULL,
-      attachment_url VARCHAR(255),
+      attachment_url TEXT,
       status VARCHAR(20) NOT NULL DEFAULT 'pending',
       admin_notes TEXT,
       reviewed_by INTEGER REFERENCES users(id),
